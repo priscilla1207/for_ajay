@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hey Ajay 🩵</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- CURSOR GLOW -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- LANDING SECTION -->
+  <section id="landing">
+    <canvas id="waveCanvas"></canvas>
+    <div class="particles" id="particles"></div>
+    <div class="hero-content">
+      <div class="robot-icon" id="robotIcon">🤖</div>
+      <p class="pre-heading">a message for you</p>
+      <h1 class="hero-title" id="heroTitle">Error 404: Robot Detected 🤖💔</h1>
+      <p class="hero-sub" id="heroSub">Hey Ajay… I think I broke something.<br>Not the system but us.</p>
+      <button class="glow-btn" id="landingBtn" onclick="startJourney()">Click to Fix This Friendship 🔧</button>
+    </div>
+    <div class="scroll-hint">scroll down</div>
+  </section>
+
+  <!-- OPENING MESSAGE SECTION -->
+  <section id="opening">
+    <div class="section-inner opening-inner">
+      <div class="letter-card">
+        <p class="letter-label"></p>
+        <p class="letter-text">Hey Ajay,</p>
+        <p class="letter-text">Okay so… I messed up. Calling you a robot sounded funny in my head, but clearly, it was <em>not</em> funny in real life.</p>
+        <p class="letter-text">And now you're actually acting like one, which is honestly worse 😭</p>
+        <p class="letter-text">So instead of a boring "sorry", I made this.</p>
+        <p class="letter-text">Because 2 years of friendship deserves more than just a text.</p>
+        <p class="letter-sign">– Your not-so-smart best friend 🩵</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUR STORY SECTION -->
+  <section id="story">
+    <div class="section-inner">
+      <p class="section-label">chapter one</p>
+      <h2 class="section-title">Our Story</h2>
+      <p class="section-sub">Two years, a lot of laughs, and one UNO game that started it all.</p>
+      <div class="timeline">
+        <div class="timeline-item left">
+          <div class="timeline-icon">🃏</div>
+          <div class="timeline-card">
+            <span class="timeline-tag">Day One</span>
+            <h3>The UNO Game</h3>
+            <p>Some random college morning, a UNO game, and a guy in a black shirt who I definitely didn't expect to become my best friend (like fr bruh). You played a +4 on me, cheated, hid the cards under the desk and what not? yet somehow we ended up talking for hours (such a bish u r).</p>
+          </div>
+        </div>
+        <div class="timeline-item right">
+          <div class="timeline-icon">😂</div>
+          <div class="timeline-card">
+            <span class="timeline-tag">Getting Closer</span>
+            <h3>From Strangers to Chaos Partners</h3>
+            <p>Slowly, the random hangouts became a routine. Late nights, dumb conversations, and somehow you became the person I'd text first when something happened.</p>
+          </div>
+        </div>
+        <div class="timeline-item left">
+          <div class="timeline-icon">🎬</div>
+          <div class="timeline-card">
+            <span class="timeline-tag">The Good Stuff</span>
+            <h3>Movies, Series, Anime & Everything In Between</h3>
+            <p>You introduced me to shows I'd never have watched alone. We argued about characters, debated endings, and somehow made even boring days feel worth it. NGL You have a great taste </p>
+          </div>
+        </div>
+        <div class="timeline-item right">
+          <div class="timeline-icon">🤝</div>
+          <div class="timeline-card">
+            <span class="timeline-tag">Achievement Unlocked</span>
+            <h3>2 Years of Friendship �</h3>
+            <p>Two years of inside jokes, shared memories, and a friendship that actually means something. That's not easy to find. And I don't want to lose it. AjeyGPT c'mon get reverted into Ajey… how long you're gonna make me wait??</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAKE CHAT SECTION -->
+  <section id="chat">
+    <div class="section-inner">
+      <p class="section-label">exhibit A</p>
+      <h2 class="section-title">See? This Is The Problem.</h2>
+      <p class="section-sub">A real conversation. I wish I was joking.</p>
+      <div class="chat-box">
+        <div class="chat-msg me" data-delay="0">
+          <span class="chat-name">Agnes</span>
+          <div class="chat-bubble">Hi 👋</div>
+        </div>
+        <div class="chat-msg him" data-delay="600">
+          <span class="chat-name">AjeyGPT 🤖</span>
+          <div class="chat-bubble">Hello. How may I assist you today?</div>
+        </div>
+        <div class="chat-msg me" data-delay="1200">
+          <span class="chat-name">Agnes</span>
+          <div class="chat-bubble">bro what 💀</div>
+        </div>
+        <div class="chat-msg him" data-delay="1800">
+          <span class="chat-name">AjeyGPT 🤖</span>
+          <div class="chat-bubble">Try chatting again after 6 hours.</div>
+        </div>
+        <div class="chat-msg me" data-delay="2400">
+          <span class="chat-name">Agnes</span>
+          <div class="chat-bubble">AJAY I MADE YOU A WHOLE WEBSITE 😭</div>
+        </div>
+        <div class="chat-msg him" data-delay="3000">
+          <span class="chat-name">AjeyGPT 🤖</span>
+          <div class="chat-bubble">Acknowledged. Processing apology… 🤖</div>
+        </div>
+        <div class="chat-msg system" data-delay="3600">
+          <div class="chat-bubble">— See? THIS is the problem. —</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PHOTO GALLERY SECTION -->
+  <section id="gallery">
+    <div class="section-inner">
+      <p class="section-label">memories</p>
+      <h2 class="section-title">Some of My Favorite Moments</h2>
+      <p class="section-sub">A few snapshots of you being you.</p>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="images/image.png" alt="memory" />
+          <p class="photo-caption">Woah! Christoper from Ratchasan?😮</p>
+        </div>
+        <div class="gallery-item">
+          <img src="images/WhatsApp Image 2026-03-22 at 16.19.04.jpeg" alt="memory" />
+          <p class="photo-caption">Such a nattu katta Diva💅🏻</p>
+        </div>
+        <div class="gallery-item wide">
+          <img src="images/WhatsApp Image 2026-03-22 at 16.19.06.jpeg" alt="memory" />
+          <p class="photo-caption">Vayasuku varuvadharku munn🧒🏻 (pinky thaa sonnaa)</p>
+        </div>
+        <div class="gallery-item">
+          <img src="images/image copy 4.png" alt="memory" />
+          <p class="photo-caption">Kannu therila thaana?🤭</p>
+        </div>
+        <div class="gallery-item">
+          <img src="images/WhatsApp Image 2026-03-22 at 16.18.56.jpeg" alt="memory" />
+          <p class="photo-caption">AjeyBaby huhh🦧</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APOLOGY / MISTAKE SECTION -->
+  <section id="apology">
+    <div class="apology-bg"></div>
+    <div class="section-inner apology-inner">
+      <p class="section-label">the real part</p>
+      <h2 class="section-title">I'm Sorry, Ajey.</h2>
+      <div class="apology-card">
+        <div class="robot-transform" id="robotTransform">
+          <span class="rt-robot">🤖</span>
+          <span class="rt-arrow">→</span>
+          <span class="rt-human">🧒🏻</span>
+        </div>
+        <p class="apology-funny">I called you a robot… but clearly, robots don't get this annoyed 🙄</p>
+        <div class="apology-divider"></div>
+        <p class="apology-text">
+          I'm sorry. Not the "formal apology" type… but the <em>"I actually miss you being normal with me"</em> type.
+        </p>
+        <p class="apology-text">
+          I know "sorry" is just a word, so I built this whole thing instead. Because you deserve more than a text that gets buried in a chat.
+        </p>
+        <p class="apology-text highlight-text">
+          You're one of the few people I actually care about keeping around. And I mean that. I do bruhhh! 🩵
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY YOU MATTER SECTION -->
+  <section id="matter">
+    <div class="section-inner">
+      <p class="section-label">just so you know</p>
+      <h2 class="section-title">Why You Actually Matter</h2>
+      <p class="section-sub">Not in a cheesy way. In a real way.</p>
+      <div class="cards-grid">
+        <div class="matter-card">
+          <div class="card-icon">🌟</div>
+          <h3>Irreplaceable</h3>
+          <p>There's no backup Ajey. You're the original and honestly the only one who gets it.</p>
+        </div>
+        <div class="matter-card">
+          <div class="card-icon">🎬</div>
+          <h3>The Watch Buddy</h3>
+          <p>Movies, anime, random YouTube rabbit holes at 2am make all of it better. Anyhow romantic genre is the worst uk.</p>
+        </div>
+        <div class="matter-card">
+          <div class="card-icon">☀️</div>
+          <h3>Makes Normal Days Better</h3>
+          <p>Even the most boring days somehow became a story when a 5'11 bish is around.</p>
+        </div>
+        <div class="matter-card">
+          <div class="card-icon">🧠</div>
+          <h3>Actually Smart</h3>
+          <p>You're calm when I'm not. You think when I react. That balance matters more than you know.</p>
+        </div>
+        <div class="matter-card">
+          <div class="card-icon">😤</div>
+          <h3>Annoying but Important</h3>
+          <p>The kind of annoying that means you're comfortable. That's rare. Don't take it as a compliment though.</p>
+        </div>
+        <div class="matter-card">
+          <div class="card-icon">🧍</div>
+          <h3>Tall + Unnecessarily Cute</h3>
+          <p>Tall enough to irritate me. Cute enough to get away with it. Annoying combo honestly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AJAY PROFILE SECTION -->
+  <section id="profile">
+    <div class="section-inner">
+      <p class="section-label">the man himself</p>
+      <h2 class="section-title">Ajay or Ajey?, Decoded.</h2>
+      <div class="profile-wrapper">
+        <div class="profile-card">
+          <div class="profile-avatar">
+            <span>A</span>
+            <div class="avatar-ring"></div>
+          </div>
+          <h2 class="profile-name">Ajay</h2>
+          <p class="profile-tagline">The calm one. The tall one. The important one.</p>
+          <div class="profile-stats">
+            <div class="stat">
+              <span class="stat-label">Zodiac</span>
+              <span class="stat-value">♍ Virgo</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Birthday</span>
+              <span class="stat-value">19 May 2005</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Height</span>
+              <span class="stat-value">Tall enough to irritate me</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Current Status</span>
+              <span class="stat-value robot-status">Acting like ChatGPT well AjeyGPT 🤖</span>
+            </div>
+          </div>
+          <div class="profile-traits">
+            <span class="trait">🧘 Calm</span>
+            <span class="trait">🩵 Kind</span>
+            <span class="trait">📏 Tall</span>
+            <span class="trait">😤 Slightly Annoying</span>
+            <span class="trait">⭐ Important</span>
+            <span class="trait">🤖 Temporarily Robotic</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL SECTION -->
+  <section id="final">
+    <canvas id="finalWave"></canvas>
+    <div class="section-inner final-inner">
+      <div class="final-robot-human">
+        <span class="frh-icon" id="frhIcon">🤖</span>
+      </div>
+      <h2 class="final-title">"Stop talking like a robot.<br>I liked you better when you were annoying."</h2>
+      <p class="final-sub">No drama. No awkwardness. Just us being us again.</p>
+      <button class="forgive-btn" id="forgiveBtn" onclick="handleForgive()">Forgive Me? 🩵</button>
+      <div class="restored-msg" id="restoredMsg">
+        <div class="restored-animation">
+          <span class="restored-hearts">🩵🩵🩵</span>
+          <h3>Friendship Restored ✅</h3>
+          <p>haha Knew you would. You're the best, Ajey. Now stop being a robot and start being Gay. 🤖→🧒🏻</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
